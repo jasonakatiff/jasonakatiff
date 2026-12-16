@@ -2,7 +2,7 @@
 
 **Creator, [theLeadRouter Lead Distribution & Call Routing Software](https://theleadrouter.com)** · **Founder & CEO, [A4D Performance Marketing Network](https://www.a4d.com)** · **Founder, [BuiltWithAI AI Builders Community](https://www.builtwithai.com)**
 
-Carlsbad, California · Performance Marketing Operator Since 2003 · Industry Handle: `@smaxor`
+Carlsbad, California · Performance Marketing Operator Since 2003
 
 [![Jason Akatiff Creator Profile](https://img.shields.io/badge/Creator%20Profile-Jason%20Akatiff-059669?style=flat-square)](https://theleadrouter.com/jason-akatiff)
 [![Jason Akatiff Blog](https://img.shields.io/badge/Essays-Jason%20Akatiff-18181B?style=flat-square)](https://jasonakatiff.com)
