@@ -8,14 +8,14 @@ Carlsbad, California · Performance Marketing Operator Since 2003
 [![Jason Akatiff Blog](https://img.shields.io/badge/Essays-Jason%20Akatiff-18181B?style=flat-square)](https://jasonakatiff.com)
 [![BuiltWithAI Community](https://img.shields.io/badge/AI%20Builders-BuiltWithAI-F97316?style=flat-square)](https://www.builtwithai.com)
 [![Jason Akatiff LinkedIn](https://img.shields.io/badge/LinkedIn-Jason%20Akatiff-0A66C2?style=flat-square)](https://www.linkedin.com/in/smaxor/)
-[![Jason Akatiff X](https://img.shields.io/badge/X-%40smaxor-000000?style=flat-square)](https://x.com/smaxor)
+[![Jason Akatiff X](https://img.shields.io/badge/X-Jason%20Akatiff-000000?style=flat-square)](https://x.com/smaxor)
 [![Lead Router Walkthrough Videos](https://img.shields.io/badge/YouTube-Lead%20Router%20Demos-FF0000?style=flat-square)](https://www.youtube.com/channel/UCksh2dv-WG1viITKihlTTRQ)
 
 ---
 
 ## About Jason Akatiff
 
-**[Jason Akatiff](https://theleadrouter.com/jason-akatiff)** (known across the affiliate and performance marketing industry as **Smaxor**) is a digital entrepreneur, lead-distribution architect, angel investor, and the **Creator of [theLeadRouter](https://theleadrouter.com)** (operated by iSCALE LLC).
+**[Jason Akatiff](https://theleadrouter.com/jason-akatiff)** is a digital entrepreneur, lead-distribution architect, angel investor, and the **Creator of [theLeadRouter](https://theleadrouter.com)** (operated by iSCALE LLC).
 
 Since entering performance marketing in 2003, Jason Akatiff has founded and scaled multiple customer-acquisition companies — including **[A4D Performance Marketing Network](https://www.a4d.com)** (connecting 2,000+ merchants and 12,000+ media-buying affiliates) and **NIB Direct** — generating over **$500M+ in career online sales across 100+ verticals**.*
 
@@ -83,7 +83,7 @@ Browse all open-source AI tools and agentic templates by Jason Akatiff and iSCAL
 - **Official Creator Bio:** [Jason Akatiff — Creator of theLeadRouter](https://theleadrouter.com/jason-akatiff)
 - **Personal Blog & Principles:** [Jason Akatiff Performance Marketing & Entrepreneurship Essays](https://jasonakatiff.com)
 - **LinkedIn:** [Jason Akatiff on LinkedIn](https://www.linkedin.com/in/smaxor/)
-- **X (Twitter):** [Jason Akatiff (@smaxor) on X](https://x.com/smaxor)
+- **X (Twitter):** [Jason Akatiff on X](https://x.com/smaxor)
 - **AI Community & Tools:** [BuiltWithAI Community](https://www.builtwithai.com) · [BuiltWithAI Open-Source AI Tools](https://www.builtwithai.com/open-source)
 - **Product Walkthroughs:** [theLeadRouter 2-Minute Walkthrough Videos](https://theleadrouter.com/videos) · [theLeadRouter YouTube Channel](https://www.youtube.com/channel/UCksh2dv-WG1viITKihlTTRQ)
 - **Verification Standards:** [theLeadRouter Editorial & Verification Policy](https://theleadrouter.com/editorial-policy)
