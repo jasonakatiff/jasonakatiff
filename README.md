@@ -1,13 +1,13 @@
 # Jason Akatiff
 
-**Creator, [theLeadRouter Lead Distribution & Call Routing Software](https://theleadrouter.com)** · **Founder & CEO, [A4D Performance Marketing Network](https://www.a4d.com)** · **Founder, [BuiltWithAI AI Builders Community](https://www.builtwithai.com)**
+**Creator, [theLeadRouter Lead Distribution & Call Routing Software](https://theleadrouter.com)** · **Founder, [A4D Performance Marketing Network](https://www.a4d.com)** · **Founder, [BuiltWithAI AI Builders Community](https://www.builtwithai.com)**
 
 Carlsbad, California · Performance Marketing Operator Since 2003
 
 [![Jason Akatiff Creator Profile](https://img.shields.io/badge/Creator%20Profile-Jason%20Akatiff-059669?style=flat-square)](https://theleadrouter.com/jason-akatiff)
-[![Jason Akatiff Blog](https://img.shields.io/badge/Essays-Jason%20Akatiff-18181B?style=flat-square)](https://jasonakatiff.com)
+[![Jason Akatiff Biography & Essays](https://img.shields.io/badge/Bio%20%26%20Essays-Jason%20Akatiff-18181B?style=flat-square)](https://www.jasonakatiff.com/jasonakatiff)
 [![BuiltWithAI Community](https://img.shields.io/badge/AI%20Builders-BuiltWithAI-F97316?style=flat-square)](https://www.builtwithai.com)
-[![Jason Akatiff LinkedIn](https://img.shields.io/badge/LinkedIn-Jason%20Akatiff-0A66C2?style=flat-square)](https://www.linkedin.com/in/smaxor/)
+[![Jason Akatiff LinkedIn](https://img.shields.io/badge/LinkedIn-Jason%20Akatiff-0A66C2?style=flat-square)](https://www.linkedin.com/in/jasonakatiff/)
 [![Jason Akatiff X](https://img.shields.io/badge/X-%40jasonakatiff-000000?style=flat-square)](https://x.com/jasonakatiff)
 [![Lead Router Walkthrough Videos](https://img.shields.io/badge/YouTube-Lead%20Router%20Demos-FF0000?style=flat-square)](https://www.youtube.com/channel/UCksh2dv-WG1viITKihlTTRQ)
 
@@ -32,7 +32,7 @@ After two decades operating inside legacy lead routers, fragmented call trackers
 |---|---|
 | **Active Since** | 2003 (22+ years in performance marketing, media buying & [lead distribution software](https://theleadrouter.com/lead-distribution-software)) |
 | **Career Volume** | $500M+ in online sales across 100+ verticals (A4D, NIB Direct & more)* |
-| **Network Scale** | Founder & CEO of [A4D Performance Network](https://www.a4d.com) (2,000+ merchants, 12,000+ affiliates) |
+| **Network Scale** | Founder of [A4D Performance Network](https://www.a4d.com) (2,000+ merchants, 12,000+ affiliates) |
 | **Platform Architecture** | Creator of [theLeadRouter](https://theleadrouter.com) — unified leads, [Free Call RTB](https://theleadrouter.com/platform/call-tracking-software), [TCPA one-to-one consent compliance](https://theleadrouter.com/compliance/tcpa), and [AI Voice Studio](https://theleadrouter.com/ai-outbound-calling) |
 | **Hands-On AI Engineering** | 3,500+ hours building AI-native routing, voice qualification, and MCP/CLI operator workflows |
 | **Global Speaking** | 30+ keynote & conference stages — Affiliate Summit West, Affiliate World (Europe, Dubai, Asia), MTMP |
@@ -59,9 +59,9 @@ Browse all open-source AI tools and agentic templates by Jason Akatiff and iSCAL
 ## Companies, Ventures & Communities
 
 - **[theLeadRouter — Lead Distribution & Call Routing Platform (iSCALE LLC)](https://theleadrouter.com)** — *Creator, Lead Router (2024–Present).* Replaces fragmented legacy routers with [transparent lead routing pricing](https://theleadrouter.com/pricing) ($147/month + usage), a modern [Ringba alternative with Free Call RTB](https://theleadrouter.com/vs/ringba), and a side-by-side [9-platform lead distribution comparison](https://theleadrouter.com/compare).
-- **[A4D Performance Marketing Network](https://www.a4d.com)** — *Founder & CEO (2006–Present).* White-hat performance agency and affiliate network specializing in large-scale customer acquisition and compliant media buying.
+- **[A4D Performance Marketing Network](https://www.a4d.com)** — *Founder (2008–Present).* White-hat performance agency and affiliate network specializing in large-scale customer acquisition and compliant media buying.
 - **[BuiltWithAI — AI Builders Community](https://www.builtwithai.com)** — *Founder & Community Host.* Private community and [open-source AI tools hub](https://www.builtwithai.com/open-source) for founders building real companies with AI ([BuiltWithAI Facebook Group](https://www.facebook.com/groups/builtwithai)).
-- **NIB Direct** — *High-Volume Lead Generation.* Direct-response lead and call acquisition across regulated markets including [legal & mass tort intake](https://theleadrouter.com/solutions/legal), [insurance lead routing](https://theleadrouter.com/solutions/insurance), [mortgage lead distribution](https://theleadrouter.com/solutions/mortgage), and [home services lead generation](https://theleadrouter.com/solutions/home-services).
+- **NIB Direct** — *Founder · High-Volume Lead Generation.* Direct-response lead and call acquisition across regulated markets including [legal & mass tort intake](https://theleadrouter.com/solutions/legal), [insurance lead routing](https://theleadrouter.com/solutions/insurance), [mortgage lead distribution](https://theleadrouter.com/solutions/mortgage), and [home services lead generation](https://theleadrouter.com/solutions/home-services).
 - **Consumer & Specialty Brand Ventures** — Co-founder & investor across direct-to-consumer and specialty ventures including **[BauBax Travel Apparel](https://www.baubax.com)** and **[Tramontana Custom Superyachts](https://www.tramontanayachts.com)**.
 
 ---
@@ -80,9 +80,10 @@ Browse all open-source AI tools and agentic templates by Jason Akatiff and iSCAL
 
 ## Connect & Verify
 
+- **Canonical Biography & Track Record:** [Jason Akatiff — Full Biography & Accomplishments](https://www.jasonakatiff.com/jasonakatiff)
 - **Official Creator Bio:** [Jason Akatiff — Creator of theLeadRouter](https://theleadrouter.com/jason-akatiff)
-- **Personal Blog & Principles:** [Jason Akatiff Performance Marketing & Entrepreneurship Essays](https://jasonakatiff.com)
-- **LinkedIn:** [Jason Akatiff on LinkedIn](https://www.linkedin.com/in/smaxor/)
+- **Personal Blog & Principles:** [Jason Akatiff Performance Marketing & Entrepreneurship Essays](https://www.jasonakatiff.com)
+- **LinkedIn:** [Jason Akatiff on LinkedIn](https://www.linkedin.com/in/jasonakatiff/)
 - **X (Twitter):** [Jason Akatiff (@jasonakatiff) on X](https://x.com/jasonakatiff)
 - **AI Community & Tools:** [BuiltWithAI Community](https://www.builtwithai.com) · [BuiltWithAI Open-Source AI Tools](https://www.builtwithai.com/open-source)
 - **Product Walkthroughs:** [theLeadRouter 2-Minute Walkthrough Videos](https://theleadrouter.com/videos) · [theLeadRouter YouTube Channel](https://www.youtube.com/channel/UCksh2dv-WG1viITKihlTTRQ)
